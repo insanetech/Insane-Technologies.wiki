@@ -33,4 +33,4 @@ While you cannot expect the same technician to attend to the issue always, you c
 Your cover plan should include all major issues. And for those that are not included, this should be mentioned clearly or they’ll end up charging additional costs.
 
 
-**Author Bio : **The Author manages [computer support in Gold Coast](https://www.insane.net.au). He helps small and medium businesses stay updated on the latest technology.
+**Author Bio :** The Author manages [computer support in Gold Coast](https://www.insane.net.au). He helps small and medium businesses stay updated on the latest technology.
